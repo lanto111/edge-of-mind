@@ -1,0 +1,9 @@
+.dart_tool/
+.packages
+.pub/
+build/
+ios/Pods/
+ios/.symlinks/
+android/.gradle/
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
